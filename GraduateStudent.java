@@ -1,5 +1,3 @@
-package task3;
-
 public class GraduateStudent extends Student {
     private String researchTopic;
 

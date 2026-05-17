@@ -1,5 +1,3 @@
-package task3;
-
 public class Student extends Person {
     protected double grade;
 
