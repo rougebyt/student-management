@@ -12,7 +12,6 @@ Concepts included:
 * Method Overriding
 * Polymorphism
 * Abstraction
-* Packages
 * Access Modifiers
 * ArrayList
 * Scanner
@@ -21,11 +20,11 @@ Concepts included:
 ## Compile
 
 ```bash
-javac -d . *.java
+javac *.java
 ```
 
 ## Run
 
 ```bash
-java task3.Main
+java Main
 ```
